@@ -14,6 +14,8 @@ IX requires Intel DPDK and a compatible Intel NIC. Current supported NICs :
 - Intel X520
 - Intel X540
 
+For more details, check the [requirements page](https://github.com/ix-project/ix/wiki/Requirements) 
+
 Setup Instructions
 ------------------
 
