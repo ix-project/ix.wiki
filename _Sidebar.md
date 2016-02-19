@@ -4,7 +4,7 @@
 
 **End-User Documentation**
 
-* [[Dependencies]]
+* [[Requirements]]
 * [[Running iX]]
 * [[Configuration]]
 * [[iX Commands Reference]]
