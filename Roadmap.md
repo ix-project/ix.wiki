@@ -1,1 +1,1 @@
-TODO hook with features ticket on issue tracker (TBD)
+The [issues](https://github.com/ix-project/ix/issues) page tracks the features that are currently being added to IX
