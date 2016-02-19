@@ -9,8 +9,10 @@ IX is licensed under an MIT-style license.  See LICENSE.
 
 Requirements
 ------------
-IX requires Intel DPDK and a compatible Intel NIC (e.g. 82599, X520,
-X540, etc).
+IX requires Intel DPDK and a compatible Intel NIC. Current supported NICs : 
+- Intel 82599
+- Intel X520
+- Intel X540
 
 Setup Instructions
 ------------------
@@ -41,4 +43,4 @@ To run the IX TCP echo server:
 
 Then, try from another computer:
 
-    echo 123 | nc -vv 192.168.21.1 1234 
+    echo 123 | nc -vv 192.168.21.1 1234
