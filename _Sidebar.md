@@ -15,6 +15,7 @@
 
 * [[Roadmap]]
 * [[Guidelines]]
+* [[libix]]
 * [[Reference]]
 * [[Bugs]]
 * [[Features Reqests]]
