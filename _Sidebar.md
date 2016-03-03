@@ -13,11 +13,11 @@
 
 **Dev Documentation**
 
+* [[Bugs/Issues|How to Report an Issue]]
+* [[Features Reqests]]
 * [[Roadmap]]
 * [[Guidelines]]
 * [[libix]]
 * [[Reference]]
-* [[Bugs]]
-* [[Features Reqests]]
 
 [[About this wiki|about]]
