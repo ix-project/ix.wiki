@@ -1,5 +1,5 @@
 ## General steps and explanation
-As a user, you need to go through the following steps every time you want to run an application on IX. Because IX is an exokernel, you will need to run the whole OS from scratch for each application independently. Make sure you went through these steps thoroughly and understand what they mean:
+As a user, you need to go through the following steps every time you want to run an application on IX. Because IX is an exokernel, you will need to run the whole OS from scratch for each application independently. Make sure you went through these steps thoroughly and understand what they mean. The following guide assumes you have already read and executed the [[compilation|compile IX]] steps:
 
 1. **version** : First, check that you have the latest IX version from the IX repository. 
 2. **requirements** : check that you have met the [[requirements]] to run IX.
