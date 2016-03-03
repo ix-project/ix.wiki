@@ -18,6 +18,3 @@ sudo ./dp/ix -- ./apps/echoserver <buffer-size>
 ```
 
 you can browse the source for this application under : `./apps/echoserver.c`
-
-## memcached
-
