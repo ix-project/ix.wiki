@@ -5,8 +5,8 @@
 **End-User Documentation**
 
 * [[Requirements]]
-* [[Running iX]]
 * [[Configuration]]
+* [[Running iX]]
 * [[iX Commands Reference]]
 * [[iX Apps]]
 * [[FAQ|Frequently-Asked-Questions]]
