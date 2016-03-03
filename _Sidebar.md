@@ -7,8 +7,6 @@
 * [[Requirements]]
 * [[Configuration]]
 * [[Running iX]]
-* [[iX Commands Reference]]
-* [[iX Apps]]
 * [[FAQ|Frequently-Asked-Questions]]
 
 **Dev Documentation**
