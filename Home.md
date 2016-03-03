@@ -11,7 +11,7 @@ IX is a specialized dataplane library operating system that solves the 4-way tra
 
 <center>Do you have a question? See if it's answered in the [[FAQ|Frequently-Asked-Questions]]!</center>  
 <br></br>
-<center>Found a bug? [[Read the guidelines first|Submitting a Bug]]!<center>  
+<center>Found a bug? [[Read the guidelines first|How to Report an Issue]]!<center>  
 <center>Want to submit a feature request? [[Read the guidelines first|Submitting-a-feature-request]]!<center>  
 <center>Interested in internals ? [[Read the IX Paper|Publications]]!<center>
 
