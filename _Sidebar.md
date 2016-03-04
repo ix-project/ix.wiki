@@ -6,7 +6,7 @@
 
 * [[Requirements]]
 * [[Configuration]]
-* [[Running iX]]
+* [[Running IX]]
 * [[FAQ|Frequently-Asked-Questions]]
 
 **Dev Documentation**
