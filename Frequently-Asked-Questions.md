@@ -19,4 +19,4 @@ follow the steps described in the [[Running IX]] page
 
 ## 6. OK so it's installed and running. What now ?
 
-you can spend some time reading the [[papers]], and if you are motivated, why not [[contribute|Features Reqests]] to IX?!
+you can spend some time reading the [[Publications]], and if you are motivated, why not [[contribute|Features Reqests]] to IX?!
