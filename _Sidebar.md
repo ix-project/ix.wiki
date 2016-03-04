@@ -16,5 +16,3 @@
 * [[Roadmap]]
 * [[Guidelines]]
 * [[libix]]
-
-[[About this wiki|about]]
