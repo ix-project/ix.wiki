@@ -4,15 +4,8 @@ The following guidelines apply to IX and all it's components. In order for a pul
 
 We enforce the [linux kernel coding guidelines](https://www.kernel.org/doc/Documentation/CodingStyle) for all C source (which is used for much if not all of IX codebase). If you don't know them, please read the linked document thoroughly before submitting a pull request for review.
 
-### 2. Commenting guidelines
-- TODO doxygen/standard C
+### 2. Code commenting guidelines
+We use doxygen-compatible, standard C comments. If you are not familiar with this commenting style, [here](http://fnch.users.sourceforge.net/doxygen_c.html) is a typical example to base yourself on. We ask potential contributors to submit *thoroughly commented pull requests* to make the review process easier for everyone.
 
 ### 3. Testing guidelines
 - TBD
-
-###  4. Documenting guidelines
-- features documentation -> feature tracker -> implementation -> write wiki
-- bug documentation -> comment on tracker describing steps to reproduce
-
-## Notes on the project workflow
-- summarize workflow (jenkins jira etc)
