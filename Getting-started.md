@@ -16,7 +16,7 @@ IX requires Intel DPDK and a compatible Intel NIC. Current supported NICs :
 
 For more details, check the [requirements page](https://github.com/ix-project/ix/wiki/Requirements) 
 
-## Setup Instructions
+## Setup IX
 
 There is currently no binary distribution of IX. You will therefore have to compile it from source. Additionally, you will need to fetch and compile the source dependencies. The following instructions explain the process of deploying IX in your environment :
  
