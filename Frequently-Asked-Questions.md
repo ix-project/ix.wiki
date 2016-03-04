@@ -15,6 +15,6 @@ follow the steps described in [[the installation page|getting started]]
 
 ## 5. How do I run IX?
 
-follow the steps described in the [[Running IX] page
+follow the steps described in the [[Running IX]] page
 
 ## 6. OK so it's installed and running. What now ?
