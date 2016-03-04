@@ -31,11 +31,13 @@ There is currently no binary distribution of IX. You will therefore have to comp
    make -sj64 -C deps/dpdk config T=x86_64-native-linuxapp-gcc
    make -sj64 -C deps/dpdk
    ```
+
 3. build IX:
    ```
    sudo apt-get install libconfig-dev libnuma-dev
    make -sj64
    ```
+
 4. run the IX TCP echo server to see if it works. (For a more detailed explanation, or if you experience issues, see the [[running IX]] page):
    ```
    cp ix.conf.sample ix.conf
@@ -45,6 +47,7 @@ There is currently no binary distribution of IX. You will therefore have to comp
    sudo insmod deps/dune/kern/dune.ko
    sudo ./dp/ix -- ./apps/echoserver 4
    ```
+
    Then, try from another computer:
    ```
    echo 123 | nc -vv 192.168.21.1 1234
