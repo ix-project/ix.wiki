@@ -1,5 +1,5 @@
 # Kernel requirements
-Currently, IX has been successfully tested on Ubuntu 14.04 and 15.10. The following kernels have been tested
+Currently, IX has been successfully tested on **Ubuntu 14.04 and 15.10**. The following kernels have been tested
 
 | kernel | builds | runs | status |
 |---|---|---|---|
