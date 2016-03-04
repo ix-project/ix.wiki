@@ -16,3 +16,5 @@
 * [[Features Reqests]]
 * [[Roadmap]]
 * [[Guidelines]]
+
+**[[Publications]]**
