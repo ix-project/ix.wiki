@@ -18,3 +18,5 @@ follow the steps described in [[the installation page|getting started]]
 follow the steps described in the [[Running IX]] page
 
 ## 6. OK so it's installed and running. What now ?
+
+you can spend some time reading the [[papers]], and, if you are motivated, [[contribute]] to IX
