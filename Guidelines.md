@@ -1,4 +1,3 @@
-## IX developpement guidelines
 The following guidelines apply to IX and all it's components. In order for a pull request to be merged into the main tree, ensure that you follow these thoroughly  :
 
 ### 1. Coding guidelines
