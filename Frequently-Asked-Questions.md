@@ -7,9 +7,11 @@ The IX dataplane leverages some existing codebases: 41% is derived from the DPDK
 
 ## 3. What are the requirements to run IX?
 
-
+known requirements are maintained in [[the requirements page|requirements]]
 
 ## 4. How do I install IX?
+
+follow the steps described in [[the installation page|getting started]]
 
 ## 5. How do I run IX?
 
