@@ -26,7 +26,7 @@ IX requires a number of libraries to build. IX has been tested to successfully b
 
 Use your package manager to resolve these dependencies or follow the instructions on the [Getting started](https://github.com/ix-project/ix/wiki/Getting-started).
 
-# Hardware dependencies
+# Hardware requirements
 
 ## NICs
 IX requires Intel DPDK and a compatible Intel NIC. Currently, IX provides DPDK drivers for the following NICs 
