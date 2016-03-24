@@ -27,7 +27,7 @@ There is currently no binary distribution of IX. You will therefore have to comp
 
 2. build the dependecies:
    ```
-   make -sj64 -C deps/dune kern libdune
+   make -sj64 -C deps/dune
    make -sj64 -C deps/dpdk config T=x86_64-native-linuxapp-gcc
    make -sj64 -C deps/dpdk
    ```
