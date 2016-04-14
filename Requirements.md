@@ -7,7 +7,7 @@ Currently, IX has been successfully tested on **Ubuntu 14.04 and 15.10**. The fo
 | 3.16.0 | YES | YES | ok |
 | 3.19.0 | NO | - | dune version kern not building (missing fast syscall functions) |
 | 4.2.0 | YES | YES | ok |
-| 4.4.0 | NO | - | dune missing kernel tags |
+| 4.4.0 | NO | - | missing dpdk support |
 
 
 # Source dependencies
