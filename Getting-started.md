@@ -51,7 +51,7 @@ There is currently no binary distribution of IX. You will therefore have to comp
    sudo ./dp/ix -- ./apps/echoserver 4
    ```
 
-   Then, try from another computer:
+   Then, try from another host:
    ```
    echo 123 | nc -vv 192.168.21.1 1234
    ```
