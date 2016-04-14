@@ -3,10 +3,10 @@ Currently, IX has been successfully tested on **Ubuntu 14.04 and 15.10**. The fo
 
 | kernel | builds | runs | status |
 |---|---|---|---|
-| 3.13.0-74-generic | YES | NO | hitting blocking syscall on missing VVAR |
-| 3.16.0-57-generic | YES | YES | ok |
-| 3.19.0-43-generic | NO | - | dune version kern not building (missing fast syscall functions) |
-| 4.2.0-27-generic | YES | YES | ok |
+| 3.13.0 | YES | NO | hitting blocking syscall on missing VVAR |
+| 3.16.0 | YES | YES | ok |
+| 3.19.0 | NO | - | dune version kern not building (missing fast syscall functions) |
+| 4.2.0 | YES | YES | ok |
 
 # Source dependencies
 
