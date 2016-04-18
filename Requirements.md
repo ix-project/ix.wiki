@@ -23,8 +23,8 @@ IX requires a number of libraries to build. IX has been tested to successfully b
 
 | package name | version |
 |---|---|
-| libconfig-dev | 1.4.9-2 |
-| libnuma-dev | 2.0.9~rc5-1ubuntu3.14.04.1 |
+| libconfig-dev | >1.4.9-2 |
+| libnuma-dev | >2.0.9 |
 
 Use your package manager to resolve these dependencies or follow the instructions on the [Getting started](https://github.com/ix-project/ix/wiki/Getting-started).
 
