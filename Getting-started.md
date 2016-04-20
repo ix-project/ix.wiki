@@ -58,7 +58,7 @@ There is currently no binary distribution of IX. You will therefore have to comp
    echo 123 | nc -vv 192.168.21.1 1234
    ```
 
-## Running IX on VFs
+## Running IX on a Virtual Function device 
 
 the above instructions assume that you run IX on your IX-compatible NIC while using another NIC for maintenance (remember that you have to remove the intel `ixgbe` driver meaning the NIC is now not available for standard userspace applications such as ssh). For this reason, IX is compatible with Virtual Functions on SR-IOV capable multiport network cards. The following instructions explain the process of deploying IX in your environment. These instructions assume an Intel 82599 NIC. In case you are using one of the other compatible cards, make the necessary adjustments to the steps below :
 
@@ -68,6 +68,7 @@ the above instructions assume that you run IX on your IX-compatible NIC while us
    ```
    TODO
    ```
+
 3. Try running IX on the newly created VF device:
    ```
    TODO
