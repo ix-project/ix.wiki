@@ -11,6 +11,9 @@ As a user, you need to go through the following steps every time you want to run
 
 Assuming correctly stepped through the above steps, you can run applications in IX virtual machines. At the time of writing this tutorial, IX is provided with the workloads described in the next section. 
 
+### virtual functions
+TODO
+
 ### automation
 TODO quickly describe host_configure
 
