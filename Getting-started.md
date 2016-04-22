@@ -52,7 +52,7 @@ There is currently no binary distribution of IX. You will therefore have to comp
    sudo insmod deps/pcidma/pcidma.ko
    ```
    
-   Note that you can automate the above steps using the `host_config` automation tool :
+   **Note** that you can automate the above steps using the `host_config` automation tool :
    ```
    ./tools/host_config --dune deps/dunde/kern --pcidma deps/pcidma tools/ix.conf
    ``` 
