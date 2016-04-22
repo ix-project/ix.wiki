@@ -20,7 +20,7 @@ For more details, check the [requirements page](https://github.com/ix-project/ix
 
 There is currently no binary distribution of IX. You will therefore have to compile it from source. Additionally, you will need to fetch and compile the source dependencies. The following instructions explain the process of deploying IX in your environment. These instructions make the following assumptions : 
 - You are using an Intel 82599 NIC. In case you are using one of the other compatible cards, make the necessary adjustments to the steps below.
-- You have another readily available NIC that you use for accessing your machine, so that you can safely remove the 82599 driver from the Kernel. If this is not the case, you can [try using VFs to multiplex your NIC](#Running IX on VFs):
+- You have another readily available NIC that you use for accessing your machine, so that you can safely remove the 82599 driver from the Kernel. If this is not the case, you can [try using VFs to multiplex your NIC](#running-ix-on-a-virtual-function-device):
  
 1. fetch the dependencies:
    ```
@@ -42,7 +42,7 @@ There is currently no binary distribution of IX. You will therefore have to comp
    make -sj64
    ```
 
-4. run the IX TCP echo server to see if it works. (For a more detailed explanation, or if you experience issues, see the [[running IX]] page):
+4. Set up the environment. (For a more detailed explanation, or if you experience issues, see the [[running IX]] page):
    ```
    cp ix.conf.sample ix.conf
    # modify at least host_addr, gateway_addr, devices, and cpu
@@ -50,6 +50,10 @@ There is currently no binary distribution of IX. You will therefore have to comp
    sudo modprobe -r ixgbe # or you NIC-equivalent driver (e.g. 'i40e', etc)
    sudo insmod deps/dune/kern/dune.ko
    sudo insmod deps/pcidma/pcidma.ko
+   ```
+
+5.  run the IX TCP echo server and check that it works.
+   ```
    sudo ./dp/ix -- ./apps/echoserver 4
    ```
 
@@ -57,7 +61,6 @@ There is currently no binary distribution of IX. You will therefore have to comp
    ```
    echo 123 | nc -vv 192.168.21.1 1234
    ```
-
 ## Running IX on a Virtual Function device 
 
 the above instructions assume that you run IX on your IX-compatible NIC while using another NIC for maintenance (remember that you have to remove the intel `ixgbe` driver meaning the NIC is now not available for standard userspace applications such as ssh). For this reason, IX is compatible with Virtual Functions on SR-IOV capable multiport network cards. The following instructions explain the process of deploying IX in your environment. These instructions assume an Intel 82599 NIC. In case you are using one of the other compatible cards, make the necessary adjustments to the steps below :
