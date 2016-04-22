@@ -86,7 +86,7 @@ the above instructions assume that you run IX on your IX-compatible NIC while us
 
    where $IFACE is the logical name assigned to your IX-compatible network device (e.g. `eth3`). You can also get the PCI address of your device using `lspci | grep -i eth`. For a more detailed explanation, see the corresponding [[wiki page|running-ix#virtual-functions]].
 
-3. Try running IX on the newly created VF device. Make sure that the "Device" field in ix.conf matches your VF PCI address (try `lspci | grep -i eth` and look for the virtual adapter) :
+3. Try running IX on the newly created VF device. Make sure that the "Device" field in `ix.conf` matches your VF PCI address (try `lspci | grep -i eth` and look for the virtual adapter) :
    ```
    sudo ./dp/ix -- ./apps/echoserver 4
    ```
