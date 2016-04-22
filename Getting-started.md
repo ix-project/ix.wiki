@@ -51,6 +51,13 @@ There is currently no binary distribution of IX. You will therefore have to comp
    sudo insmod deps/dune/kern/dune.ko
    sudo insmod deps/pcidma/pcidma.ko
    ```
+   
+   Note that you can automate the above steps using the `host_config` automation tool :
+   ```
+   ./tools/host_config --dune deps/dunde/kern --pcidma deps/pcidma tools/ix.conf
+   ``` 
+
+   where `--dune` sets the path to the compiled dune kernel module from step 3 above, and `--pcidma` to the compiled pcidma module respectively. Don't forget to edit `tools/ix.conf` so that it matches your hardware configuration (See the corresponding  [[wiki page|Running-IX#automation]] for detailed info.
 
 5.  run the IX TCP echo server and check that it works.
    ```
