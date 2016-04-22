@@ -1,4 +1,4 @@
-## General steps and explanation
+## configuration 
 As a user, you need to go through the following steps every time you want to run an application on IX. Because IX is an exokernel, you will need to run the whole OS from scratch for each application independently. Make sure you went through these steps thoroughly and understand what they mean. The following guide assumes you have already read and executed the [[compilation|compile IX]] steps:
 
 1. **version** : First, check that you have the latest IX version from the IX repository. 
@@ -9,9 +9,12 @@ As a user, you need to go through the following steps every time you want to run
 6. **prepare kernel (2)** Additionnaly, we use [[dune|https://github.com/ix-project/dune]] to access the Hardware from the virtual machine. Assuming you followed the compilation steps, you should have both the dune kernel module and the dune library ready to use under `/deps/dune`. To load the dune kernel module : `sudo insmod deps/dune/kern/dune.ko` 
 7. **prepare kernel (3)** Additionnaly, we use a custom [[pcidma|https://github.com/ix-project/pcidma]] PCI device driver to make sure that DMA will be disabled when the program terminates. : `sudo insmod deps/pcidma/pcidma.ko` 
 
-Assuming correctly stepped through the above steps, you can run applications in IX virtual machines. At the time of writing this tutorial, IX is provided with the following applications, for demonstration purposes:
+Assuming correctly stepped through the above steps, you can run applications in IX virtual machines. At the time of writing this tutorial, IX is provided with the workloads described in the next section. 
 
-## echoserver
+### automation
+
+## workloads
+### echoserver
 Once you have gone through the general running steps above, you can run the echoserver provided with ix with:
 
 ```
@@ -19,3 +22,6 @@ sudo ./dp/ix -- ./apps/echoserver <buffer-size>
 ```
 
 you can browse the source for this application under : `./apps/echoserver.c`
+
+## memcached
+TODO
