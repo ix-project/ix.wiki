@@ -52,7 +52,7 @@ There is currently no binary distribution of IX. You will therefore have to comp
    sudo insmod deps/pcidma/pcidma.ko
    ```
    
-   **Note** that you can automate the above steps using the `host_configure` automation tool :
+   **Note** that you we now automate the above steps using the `host_configure` automation tool :
    ```
    ./tools/host_configure --dune deps/dunde/kern --pcidma deps/pcidma tools/ix.conf
    ``` 
@@ -85,6 +85,12 @@ the above instructions assume that you run IX on your IX-compatible NIC while us
    ```
 
    where $IFACE is the logical name assigned to your IX-compatible network device (e.g. `eth3`). You can also get the PCI address of your device using `lspci | grep -i eth`. For a more detailed explanation, see the corresponding [[wiki page|running-ix#virtual-functions]].
+
+  **Note** that we now automate the above steps using the `host_configure` automation tool :
+   ```
+   ./tools/host_configure --dune deps/dunde/kern --pcidma deps/pcidma tools/ix_vf.conf
+   ``` 
+    Don't forget to edit `tools/ix.conf` so that it matches your hardware configuration (See the corresponding  [[wiki page|Running-IX#automation]] for detailed info.
 
 3. Try running IX on the newly created VF device. Make sure that the "Device" field in `ix.conf` matches your VF PCI address (try `lspci | grep -i eth` and look for the virtual adapter) :
    ```
