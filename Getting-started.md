@@ -52,9 +52,9 @@ There is currently no binary distribution of IX. You will therefore have to comp
    sudo insmod deps/pcidma/pcidma.ko
    ```
    
-   **Note** that you we now automate the above steps using the `host_configure` automation tool :
+   **Note** that you we now automate the above steps using the `make_env` automation tool :
    ```
-   ./tools/host_configure --dune deps/dunde/kern --pcidma deps/pcidma tools/ix.conf
+   ./tools/make_env ix --dune deps/dunde --pcidma deps/pcidma <IFACE>
    ``` 
 
    where `--dune` sets the path to the compiled dune kernel module from step 3 above, and `--pcidma` to the compiled pcidma module respectively. Don't forget to edit `tools/ix.conf` so that it matches your hardware configuration (See the corresponding  [[wiki page|Running-IX#automation]] for detailed info.
