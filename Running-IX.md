@@ -12,7 +12,13 @@ As a user, you need to go through the following steps every time you want to run
 Assuming correctly stepped through the above steps, you can run applications in IX virtual machines. At the time of writing this tutorial, IX is provided with the workloads described in the next section. 
 
 ### virtual functions
-TODO
+the above instructions assume that you run IX on your IX-compatible NIC while using another NIC for maintenance (remember that you have to remove the driver (in this instance intel ixgbe) meaning the NIC is now not available for standard userspace applications such as ssh). For this reason, IX is compatible with Virtual Functions on SR-IOV capable multiport network cards. The following instructions explain the process of deploying IX in your environment using VFs.
+
+1. Run steps 1-4.
+2. Get the PCI device bus address : `PCI_DEVICE="$(basename "$(readlink "/sys/class/net/$IFACE/device")")"`. We will use this address to configure Virtual Functions in the next step.
+3. Ennable a single virtual function on the device. The driver will pick this configuration option and set up the VF accordingly : `echo 1 > "/sys/bus/pci/devices/$PCI_DEVICE/sriov_numvfs"` you can check that your VF has effectively been set up using `lspci | grep -i eth` and looking for a "Virtual Network Device".
+4. Eventhough we will remove the virtual device driver in order for IX to get a lock on it, we still need to initialize the virtual device properly otherwise IX might not work as expected. In order to do this, we use the `ifconfig` tool with a dummy IP address. This ensures that the Kernel has configured the device properly and can access it subsequently : 
+`sudo ifconfig $VIRTUAL_IFACE 192.168.1.100`
 
 ### automation
 TODO quickly describe host_configure
