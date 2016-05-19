@@ -90,7 +90,6 @@ the above instructions assume that you run IX on your IX-compatible NIC while us
    ```
    ./tools/make_env ix --dune deps/dunde/kern --pcidma deps/pcidma -v $IFACE
    ``` 
-    Don't forget to edit `tools/ix.conf` so that it matches your hardware configuration (See the corresponding  [[wiki page|Running-IX#automation]] for detailed info.
 
 3. Try running IX on the newly created VF device. Make sure that the "Device" field in `ix.conf` matches your VF PCI address (try `lspci | grep -i eth` and look for the virtual adapter) :
    ```
