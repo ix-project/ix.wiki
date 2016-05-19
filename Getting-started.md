@@ -71,7 +71,7 @@ There is currently no binary distribution of IX. You will therefore have to comp
 
 ## Running IX on a Virtual Function device 
 
-the above instructions assume that you run IX on your IX-compatible NIC while using another NIC for maintenance (remember that you have to remove the driver (in this instance intel `ixgbe`) meaning the NIC is now not available for standard userspace applications such as ssh). For this reason, IX is compatible with Virtual Functions on SR-IOV capable multiport network cards. The following instructions explain the process of deploying IX in your environment using VFs. For the sake of simplicity, the following instructions assume an Intel 82599 NIC. In case you are using one of the other compatible cards, make the necessary adjustments to the steps below :
+IX is compatible with Virtual Functions on SR-IOV capable multiport network cards. The following instructions explain the process of deploying IX in your environment using VFs. For the sake of simplicity, the following instructions assume an Intel 82599 NIC. In case you are using one of the other compatible cards, make the necessary adjustments to the steps below :
 
 1. follow steps 1-3. Make sure make the corresponding adjustments (driver) to suit your network card.
 
