@@ -9,19 +9,17 @@ As a user, you need to go through the following steps every time you want to run
 6. **prepare kernel (2)** Additionnaly, we use [[dune|https://github.com/ix-project/dune]] to access the Hardware from the virtual machine. Assuming you followed the compilation steps, you should have both the dune kernel module and the dune library ready to use under `/deps/dune`. To load the dune kernel module : `sudo insmod deps/dune/kern/dune.ko` 
 7. **prepare kernel (3)** Additionnaly, we use a custom [[pcidma|https://github.com/ix-project/pcidma]] PCI device driver to make sure that DMA will be disabled when the program terminates. : `sudo insmod deps/pcidma/pcidma.ko` 
 
-Assuming correctly stepped through the above steps, you can run applications in IX virtual machines. At the time of writing this tutorial, IX is provided with the workloads described in the next section. 
+Assuming correctly stepped through the above steps, you can run applications in IX virtual machines. See below for how to test this using the echoserver application.
 
 ### virtual functions
-the above instructions assume that you run IX on your IX-compatible NIC while using another NIC for maintenance (remember that you have to remove the driver (in this instance intel ixgbe) meaning the NIC is now not available for standard userspace applications such as ssh). For this reason, IX is compatible with Virtual Functions on SR-IOV capable multiport network cards. The following instructions explain the process of deploying IX in your environment using VFs.
+the above instructions assume that you run IX on your IX-compatible NIC while using another NIC for maintenance (remember that you have to remove the driver (in this instance intel ixgbe) meaning the NIC is now not available for standard userspace applications such as ssh). For this reason, IX is compatible with Virtual Functions on SR-IOV capable multiport network cards. The following instructions explain the process of deploying IX in your environment using VFs. For the sake of simplicity, the following instructions assume an Intel 82599 NIC (ixgbe driver). In case you are using one of the other compatible cards, make sure you replace any instance of `ixgbe` with the appropriate NIC driver name.
 
 1. Run steps 1-4.
-2. Get the PCI device bus address : `PCI_DEVICE="$(basename "$(readlink "/sys/class/net/$IFACE/device")")"`. We will use this address to configure Virtual Functions in the next step.
-3. Ennable a single virtual function on the device. The driver will pick this configuration option and set up the VF accordingly : `echo 1 > "/sys/bus/pci/devices/$PCI_DEVICE/sriov_numvfs"` you can check that your VF has effectively been set up using `lspci | grep -i eth` and looking for a "Virtual Network Device".
-4. Eventhough we will remove the virtual device driver in order for IX to get a lock on it, we still need to initialize the virtual device properly otherwise IX might not work as expected. In order to do this, we use the `ifconfig` tool with a dummy IP address. This ensures that the Kernel has configured the device properly and can access it subsequently : 
-`sudo ifconfig $VIRTUAL_IFACE 192.168.1.100`
+2. **turn VFs on** Get the PCI device bus address : `PCI_DEVICE="$(basename "$(readlink "/sys/class/net/$IFACE/device")")"`, then to Enable a single virtual function on the device: `echo 1 > "/sys/bus/pci/devices/$PCI_DEVICE/sriov_numvfs"`. The driver will pick this configuration option and set up the VF accordingly. You can check that your VF has effectively been set up using `lspci | grep -i eth` and looking for a "Virtual Network Device".
+3. **Initialize the VF** Even though we will remove the virtual device driver in order for IX to get a lock on it, we still need to initialize the virtual device properly otherwise IX might not work as expected. In order to do this, we use the `ifconfig` tool with a dummy IP address. This ensures that the Kernel has configured the device properly and can access it subsequently. First do `ifconfig -a` to see the virtual interface name, then:  `sudo ifconfig $VIRTUAL_IFACE 192.168.1.100`. 
+4. **prepare kernel (1)** : Because the application in the container will use the IX network stack, you need to make sure you unload the kernel network stack for the virtual function device on which we will run IX. For this, we unload the intel VF driver before running ix : `sudo modprobe -r ixgbevf`. This step is mendatory as IX will not be able to get a lock on the network device otherwise.
 
-### automation
-TODO quickly describe host_configure
+Assuming correctly stepped through the above steps, you can run applications in IX on a VF. See below for how to test this using the echoserver application.
 
 ## echoserver
 Once you have gone through the general running steps above, you can run the echoserver provided with ix with:
