@@ -20,7 +20,7 @@ For more details, check the [requirements page](https://github.com/ix-project/ix
 
 There is currently no binary distribution of IX. You will therefore have to compile it from source. Additionally, you will need to fetch and compile the source dependencies. The following instructions explain the process of deploying IX in your environment. These instructions make the following assumptions : 
 - You are using an Intel 82599 NIC. In case you are using one of the other compatible cards, make the necessary adjustments to the steps below.
-- You have another readily available NIC that you use for accessing your machine, so that you can safely remove the 82599 driver from the Kernel. If this is not the case, you can [try using VFs to multiplex your NIC](#running-ix-on-a-virtual-function-device):
+- You have another readily available NIC that you use for accessing your machine, so that you can safely remove the ixgbe driver from the Kernel. If this is not the case, you can [try using VFs to multiplex your NIC](#running-ix-on-a-virtual-function-device):
  
 1. fetch the dependencies:
    ```
