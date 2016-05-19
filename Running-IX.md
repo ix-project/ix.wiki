@@ -17,15 +17,17 @@ TODO
 ### automation
 TODO quickly describe host_configure
 
-## workloads
-### echoserver
+## echoserver
 Once you have gone through the general running steps above, you can run the echoserver provided with ix with:
 
 ```
-sudo ./dp/ix -- ./apps/echoserver <buffer-size>
+sudo ./dp/ix -- ./apps/echoserver 16
+```
+
+and then from another host on the same network
+
+```
+echo "Hello World" | nc -vv <IP> <PORT>
 ```
 
 you can browse the source for this application under : `./apps/echoserver.c`
-
-## memcached
-TODO
