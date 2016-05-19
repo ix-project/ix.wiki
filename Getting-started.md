@@ -54,10 +54,10 @@ There is currently no binary distribution of IX. You will therefore have to comp
    
    **Note** that you we now automate the above steps using the `make_env` automation tool :
    ```
-   ./tools/make_env ix --dune deps/dunde --pcidma deps/pcidma <IFACE>
+   ./tools/make_env ix --dune deps/dunde --pcidma deps/pcidma $IFACE
    ``` 
 
-   where `--dune` sets the path to the compiled dune kernel module from step 3 above, and `--pcidma` to the compiled pcidma module respectively. Don't forget to edit `tools/ix.conf` so that it matches your hardware configuration (See the corresponding  [[wiki page|Running-IX#automation]] for detailed info.
+   where `--dune` sets the path to the compiled dune kernel module from step 3 above, and `--pcidma` to the compiled pcidma module respectively and `$IFACE` is the interface name. Don't forget to edit `tools/ix.conf` so that it matches your hardware configuration (See the corresponding  [[wiki page|Running-IX#automation]] for detailed info.
 
 5.  run the IX TCP echo server and check that it works. Make sure that at least the "Device" field in ix.conf matches your hardware setup :
    ```
@@ -80,15 +80,15 @@ the above instructions assume that you run IX on your IX-compatible NIC while us
    modprobe ixgbe # make sure your device driver is loaded. adjust this to your configuration.
    PCI_DEVICE="$(basename "$(readlink "/sys/class/net/$IFACE/device")")"
    echo 1 > "/sys/bus/pci/devices/$PCI_DEVICE/sriov_numvfs"
-   ip link set $IFACE vf 0 mac 02:00:00:00:00:00
+   sudo ifconfig $VIRTUAL_IFACE 192.168.1.100
    modprobe -r ixgbevf # adjust this to match your configuration.
    ```
 
-   where $IFACE is the logical name assigned to your IX-compatible network device (e.g. `eth3`). You can also get the PCI address of your device using `lspci | grep -i eth`. For a more detailed explanation, see the corresponding [[wiki page|running-ix#virtual-functions]].
+   where `$IFACE` is the logical name assigned to your IX-compatible network device (e.g. `eth3`), and `$VIRTUAL_IFACE` is the logical name assigned to the VF. You can also get the PCI address of your device using `lspci | grep -i eth`. For a more detailed explanation, see the corresponding [[wiki page|running-ix#virtual-functions]].
 
   **Note** that we now automate the above steps using the `host_configure` automation tool :
    ```
-   ./tools/host_configure --dune deps/dunde/kern --pcidma deps/pcidma tools/ix_vf.conf
+   ./tools/make_env ix --dune deps/dunde/kern --pcidma deps/pcidma -v $IFACE
    ``` 
     Don't forget to edit `tools/ix.conf` so that it matches your hardware configuration (See the corresponding  [[wiki page|Running-IX#automation]] for detailed info.
 
