@@ -1,5 +1,5 @@
 # Kernel requirements
-Currently, IX has been successfully tested on **Ubuntu 14.04 and 15.10**. The following kernels have been tested
+Currently, IX has been successfully tested on **Ubuntu 14.04 LTS, 15.10 and 16.04 LTS**. The following kernels have been tested
 
 | kernel | builds | runs | status |
 |---|---|---|---|
@@ -7,7 +7,7 @@ Currently, IX has been successfully tested on **Ubuntu 14.04 and 15.10**. The fo
 | 3.16.0 | YES | YES | ok |
 | 3.19.0 | NO | - | dune version kern not building (missing fast syscall functions) |
 | 4.2.0 | YES | YES | ok |
-| 4.4.0 | YES | - | ok |
+| 4.4.0 | YES | YES | ok |
 
 
 # Source dependencies
