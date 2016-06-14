@@ -6,7 +6,7 @@ IX configuration is defined in the ix.conf file that must be placed at the root 
    * `gateway_addr` : default gateway IP address
    * `arp` : static arp entries to be added to the interface arp table
    * `devices` : the PCI device(s) to scan for ethernet controllers. Format is a list of `<dddd:bb:ss.ff>` where d=domain, b=bus, s=slot, f=function. Note that `lspci | grep Ethernet` allows you to see available Ethernet controllers.
-   * `cpu` : Indicates which process unit(s) (P) this IX instance should manage. WARNING: If this setting defines multiple nodes, make sure they are part of the same NUMA socket. On most architectures, the IDs of processing units on the same socket are interleaved. Note that `lstopo` allows you to see NUMA nodes topology.
+   * `cpu` : Indicates which process unit(s) (P) this IX instance should manage. WARNING: If this setting defines multiple nodes, make sure they are part of the same NUMA socket. On most architectures, the IDs of processing units on the same socket are interleaved. Note that `lstopo` allows you to see NUMA nodes topology. Also, be aware that IX can not run on more than 4 cores when running on VFs.
    * `batch` : Specifies maximum batch size of received packets to process. Default is: 64.
 
 
